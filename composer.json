@@ -5,6 +5,13 @@
     "keywords": ["contao", "bundle", "kern", "kern-ux", "design system", "barrierefreiheit"],
     "homepage": "https://github.com/derkosmonaut/kern_contao",
     "license": "GPL-3.0-or-later",
+    "authors": [
+        {
+            "name": "Sebastian Baller / bbsMEDIEN",
+            "homepage": "https://bbsmedien.de",
+            "role": "Developer"
+        }
+    ],
     "support": {
         "issues": "https://github.com/derkosmonaut/kern_contao/issues",
         "source": "https://github.com/derkosmonaut/kern_contao"
